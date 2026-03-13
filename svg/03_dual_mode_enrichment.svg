@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f8f9fa" rx="14"/>
+
+  <!-- Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a1a2e">Dual-Mode Enrichment</text>
+  <text x="400" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">Loop Mix Ratio 시각화 (예시: 10회 기준)</text>
+
+  <!-- ── Pass blocks row ── -->
+  <!-- Labels above -->
+  <text x="50" y="78" font-family="Arial, sans-serif" font-size="11" fill="#888">Pass #</text>
+  <text x="85" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">1</text>
+  <text x="155" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">2</text>
+  <text x="225" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">3</text>
+  <text x="295" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">4</text>
+  <text x="365" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">5</text>
+  <text x="435" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">6</text>
+  <text x="505" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">7</text>
+  <text x="575" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">8</text>
+  <text x="645" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">9</text>
+  <text x="715" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#555">10</text>
+
+  <!-- Block 1: Divergent -->
+  <rect x="50" y="84" width="70" height="44" rx="6" fill="#3a86ff"/>
+  <text x="85" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">D</text>
+
+  <!-- Block 2: Validation -->
+  <rect x="120" y="84" width="70" height="44" rx="6" fill="#f72585"/>
+  <text x="155" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">V</text>
+
+  <!-- Block 3: Divergent -->
+  <rect x="190" y="84" width="70" height="44" rx="6" fill="#3a86ff"/>
+  <text x="225" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">D</text>
+
+  <!-- Block 4: Validation -->
+  <rect x="260" y="84" width="70" height="44" rx="6" fill="#f72585"/>
+  <text x="295" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">V</text>
+
+  <!-- Block 5: Divergent -->
+  <rect x="330" y="84" width="70" height="44" rx="6" fill="#3a86ff"/>
+  <text x="365" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">D</text>
+
+  <!-- Block 6: Divergent -->
+  <rect x="400" y="84" width="70" height="44" rx="6" fill="#3a86ff"/>
+  <text x="435" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">D</text>
+
+  <!-- Block 7: Validation -->
+  <rect x="470" y="84" width="70" height="44" rx="6" fill="#f72585"/>
+  <text x="505" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">V</text>
+
+  <!-- Block 8: Divergent -->
+  <rect x="540" y="84" width="70" height="44" rx="6" fill="#3a86ff"/>
+  <text x="575" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">D</text>
+
+  <!-- Block 9: Divergent -->
+  <rect x="610" y="84" width="70" height="44" rx="6" fill="#3a86ff"/>
+  <text x="645" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">D</text>
+
+  <!-- Block 10: Validation (last — highlighted) -->
+  <rect x="680" y="80" width="70" height="52" rx="6" fill="#f72585" stroke="#ffcf00" stroke-width="3"/>
+  <text x="715" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">V</text>
+  <text x="715" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#ffcf00">마지막</text>
+
+  <!-- Counts summary -->
+  <rect x="50" y="148" width="350" height="30" rx="6" fill="#e3f0ff"/>
+  <rect x="50" y="155" width="14" height="14" rx="2" fill="#3a86ff"/>
+  <text x="72" y="168" font-family="Arial, sans-serif" font-size="12" fill="#3a86ff" font-weight="bold">Divergent Pass: 6회 (60%)</text>
+
+  <rect x="420" y="148" width="330" height="30" rx="6" fill="#fce4ec"/>
+  <rect x="420" y="155" width="14" height="14" rx="2" fill="#f72585"/>
+  <text x="442" y="168" font-family="Arial, sans-serif" font-size="12" fill="#f72585" font-weight="bold">Validation Pass: 4회 (40%)</text>
+
+  <!-- ── Mode cards ── -->
+
+  <!-- Validation Card -->
+  <rect x="50" y="198" width="330" height="172" rx="12" fill="#ffffff" stroke="#f72585" stroke-width="2"/>
+  <rect x="50" y="198" width="330" height="44" rx="12" fill="#f72585"/>
+  <rect x="50" y="230" width="330" height="12" fill="#f72585"/>
+  <text x="215" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Validation Pass — 검증형</text>
+  <text x="70" y="262" font-family="Arial, sans-serif" font-size="12" fill="#333">• 왜 약한가?</text>
+  <text x="70" y="281" font-family="Arial, sans-serif" font-size="12" fill="#333">• 사용자가 실제로 원하는가?</text>
+  <text x="70" y="300" font-family="Arial, sans-serif" font-size="12" fill="#333">• 가치 제안이 충분히 설득력 있는가?</text>
+  <text x="70" y="319" font-family="Arial, sans-serif" font-size="12" fill="#333">• 복잡도 대비 매력이 충분한가?</text>
+  <text x="70" y="338" font-family="Arial, sans-serif" font-size="12" fill="#333">• 너무 일반적이거나 흔한 아이디어인가?</text>
+  <text x="70" y="357" font-family="Arial, sans-serif" font-size="11" fill="#888">→ 결과: 약점, 보완점, 불명확한 가정 정리</text>
+
+  <!-- Divergent Card -->
+  <rect x="420" y="198" width="330" height="172" rx="12" fill="#ffffff" stroke="#3a86ff" stroke-width="2"/>
+  <rect x="420" y="198" width="330" height="44" rx="12" fill="#3a86ff"/>
+  <rect x="420" y="230" width="330" height="12" fill="#3a86ff"/>
+  <text x="585" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Divergent Pass — 발산형</text>
+  <text x="440" y="262" font-family="Arial, sans-serif" font-size="12" fill="#333">• 새로운 사용자 관점 추가</text>
+  <text x="440" y="281" font-family="Arial, sans-serif" font-size="12" fill="#333">• 대안 시나리오 탐색</text>
+  <text x="440" y="300" font-family="Arial, sans-serif" font-size="12" fill="#333">• 시장 또는 문제 정의 확장</text>
+  <text x="440" y="319" font-family="Arial, sans-serif" font-size="12" fill="#333">• 추가 조사 또는 비교</text>
+  <text x="440" y="338" font-family="Arial, sans-serif" font-size="12" fill="#333">• 새로운 제품 형태 또는 맥락 제안</text>
+  <text x="440" y="357" font-family="Arial, sans-serif" font-size="11" fill="#888">→ 결과: 폭·깊이·응용 가능성 확장</text>
+
+  <!-- Footer note -->
+  <text x="400" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">※ 최종 패스는 반드시 Validation — 확장 후 최소 1회 이상 검토·정리 필수</text>
+</svg>

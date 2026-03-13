@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460">
+  <!-- Background -->
+  <rect width="880" height="460" fill="#f8f9fa" rx="12"/>
+
+  <!-- Title -->
+  <text x="440" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a1a2e">핵심 도메인 개념 (Domain Concepts)</text>
+
+  <!-- ─────────── ROW 1 ─────────── -->
+
+  <!-- Guidance -->
+  <rect x="20" y="60" width="195" height="88" rx="10" fill="#4361ee"/>
+  <text x="117" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Guidance</text>
+  <line x1="40" y1="97" x2="194" y2="97" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="117" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cdd8ff">사람이 제공하는 방향 힌트,</text>
+  <text x="117" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cdd8ff">코멘트, 제약 조건</text>
+
+  <!-- Guidance Consumption -->
+  <rect x="235" y="60" width="195" height="88" rx="10" fill="#3a56d4"/>
+  <text x="332" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Guidance Consumption</text>
+  <line x1="255" y1="97" x2="410" y2="97" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="332" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cdd8ff">사용된 guidance를</text>
+  <text x="332" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cdd8ff">consumed 상태로 전환</text>
+
+  <!-- Fallback Ideation -->
+  <rect x="450" y="60" width="195" height="88" rx="10" fill="#7209b7"/>
+  <text x="547" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Fallback Ideation</text>
+  <line x1="470" y1="97" x2="625" y2="97" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="547" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e0c8ff">guidance 없을 때</text>
+  <text x="547" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e0c8ff">기본 아이디어 생성 방식</text>
+
+  <!-- Single Active Loop -->
+  <rect x="665" y="60" width="195" height="88" rx="10" fill="#560bad"/>
+  <text x="762" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Single Active Loop</text>
+  <line x1="685" y1="97" x2="840" y2="97" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="762" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e0c8ff">동시에 하나의 루프만</text>
+  <text x="762" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e0c8ff">실행 보장</text>
+
+  <!-- ─────────── ROW 2 ─────────── -->
+
+  <!-- Validation Pass -->
+  <rect x="20" y="175" width="195" height="88" rx="10" fill="#f72585"/>
+  <text x="117" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Validation Pass</text>
+  <line x1="40" y1="212" x2="194" y2="212" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="117" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffd6ec">비판·검토·약점 분석으로</text>
+  <text x="117" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffd6ec">아이디어 보완</text>
+
+  <!-- Divergent Pass -->
+  <rect x="235" y="175" width="195" height="88" rx="10" fill="#3a86ff"/>
+  <text x="332" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Divergent Pass</text>
+  <line x1="255" y1="212" x2="410" y2="212" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="332" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#d0e8ff">확장·변형·대안 탐색으로</text>
+  <text x="332" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#d0e8ff">가능성 확대</text>
+
+  <!-- Idea Maturation Loop -->
+  <rect x="450" y="175" width="195" height="88" rx="10" fill="#06d6a0"/>
+  <text x="547" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Idea Maturation Loop</text>
+  <line x1="470" y1="212" x2="625" y2="212" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="547" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#c8fff2">초안을 반복 개선해</text>
+  <text x="547" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#c8fff2">보고 수준까지 발전</text>
+
+  <!-- Safety Cap -->
+  <rect x="665" y="175" width="195" height="88" rx="10" fill="#ef233c"/>
+  <text x="762" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Safety Cap</text>
+  <line x1="685" y1="212" x2="840" y2="212" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="762" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffd0d0">과도한 반복 방지</text>
+  <text x="762" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffd0d0">최대 10회 상한</text>
+
+  <!-- ─────────── ROW 3 ─────────── -->
+
+  <!-- Idea Dossier -->
+  <rect x="20" y="290" width="195" height="88" rx="10" fill="#fb8500"/>
+  <text x="117" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Idea Dossier</text>
+  <line x1="40" y1="327" x2="194" y2="327" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="117" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff0d0">루프 종료 후 생성되는</text>
+  <text x="117" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff0d0">최종 보고 문서</text>
+
+  <!-- Duplicate Guard -->
+  <rect x="235" y="290" width="195" height="88" rx="10" fill="#e07800"/>
+  <text x="332" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Duplicate Guard</text>
+  <line x1="255" y1="327" x2="410" y2="327" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="332" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff0d0">기존 아이디어와의</text>
+  <text x="332" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff0d0">중복 여부 검사</text>
+
+  <!-- Loop Mix Ratio -->
+  <rect x="450" y="290" width="195" height="88" rx="10" fill="#8338ec"/>
+  <text x="547" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Loop Mix Ratio</text>
+  <line x1="470" y1="327" x2="625" y2="327" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="547" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e8d5ff">Validation : Divergent</text>
+  <text x="547" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e8d5ff">배치 비율 설정값</text>
+
+  <!-- Dual-Mode Enrichment -->
+  <rect x="665" y="290" width="195" height="88" rx="10" fill="#6a28c4"/>
+  <text x="762" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Dual-Mode Enrichment</text>
+  <line x1="685" y1="327" x2="840" y2="327" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="762" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e8d5ff">검증형+발산형 루프를</text>
+  <text x="762" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e8d5ff">교차 적용하는 방식</text>
+
+  <!-- ─────────── Legend ─────────── -->
+  <rect x="20" y="405" width="14" height="14" rx="3" fill="#4361ee"/>
+  <text x="40" y="417" font-family="Arial, sans-serif" font-size="11" fill="#444">입력 관리</text>
+
+  <rect x="140" y="405" width="14" height="14" rx="3" fill="#f72585"/>
+  <text x="160" y="417" font-family="Arial, sans-serif" font-size="11" fill="#444">검증 단계</text>
+
+  <rect x="260" y="405" width="14" height="14" rx="3" fill="#3a86ff"/>
+  <text x="280" y="417" font-family="Arial, sans-serif" font-size="11" fill="#444">발산 단계</text>
+
+  <rect x="380" y="405" width="14" height="14" rx="3" fill="#06d6a0"/>
+  <text x="400" y="417" font-family="Arial, sans-serif" font-size="11" fill="#444">성숙 구조</text>
+
+  <rect x="500" y="405" width="14" height="14" rx="3" fill="#fb8500"/>
+  <text x="520" y="417" font-family="Arial, sans-serif" font-size="11" fill="#444">출력 문서</text>
+
+  <rect x="620" y="405" width="14" height="14" rx="3" fill="#ef233c"/>
+  <text x="640" y="417" font-family="Arial, sans-serif" font-size="11" fill="#444">안전장치</text>
+</svg>

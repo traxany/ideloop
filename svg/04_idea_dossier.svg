@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420">
+  <!-- Background -->
+  <rect width="780" height="420" fill="#f8f9fa" rx="14"/>
+
+  <!-- Title -->
+  <text x="390" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a1a2e">Idea Dossier — 최종 보고 문서 구조</text>
+  <text x="390" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">하나의 아이디어 루프가 끝난 뒤 생성되는 비교 가능한 결과 문서</text>
+
+  <!-- Document wrapper -->
+  <rect x="40" y="66" width="700" height="324" rx="12" fill="#ffffff" stroke="#fb8500" stroke-width="2.5"/>
+
+  <!-- Document header bar -->
+  <rect x="40" y="66" width="700" height="48" rx="12" fill="#fb8500"/>
+  <rect x="40" y="100" width="700" height="14" fill="#fb8500"/>
+  <text x="390" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">📄  Idea Dossier</text>
+
+  <!-- ── Row 1 ── -->
+
+  <!-- Cell 1: 아이디어 제목 + 핵심 문제 -->
+  <rect x="56" y="128" width="200" height="70" rx="8" fill="#fff3e0" stroke="#fb8500" stroke-width="1.5"/>
+  <text x="156" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e07800">아이디어 제목</text>
+  <line x1="72" y1="157" x2="240" y2="157" stroke="#fb8500" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="156" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">핵심 문제 · 대상 사용자</text>
+  <text x="156" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Who / What problem</text>
+
+  <!-- Cell 2: 가치 제안 -->
+  <rect x="272" y="128" width="200" height="70" rx="8" fill="#e8f5e9" stroke="#06d6a0" stroke-width="1.5"/>
+  <text x="372" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#069c75">가치 제안</text>
+  <line x1="288" y1="157" x2="456" y2="157" stroke="#06d6a0" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="372" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">왜 흥미로운가</text>
+  <text x="372" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Why it matters</text>
+
+  <!-- Cell 3: 발전 과정 요약 -->
+  <rect x="488" y="128" width="236" height="70" rx="8" fill="#e8eaf6" stroke="#4361ee" stroke-width="1.5"/>
+  <text x="606" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3a56d4">발전 과정 요약</text>
+  <line x1="504" y1="157" x2="708" y2="157" stroke="#4361ee" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="606" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">각 Pass 주요 변화</text>
+  <text x="606" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Maturation history</text>
+
+  <!-- ── Row 2 ── -->
+
+  <!-- Cell 4: 주요 약점 -->
+  <rect x="56" y="214" width="200" height="70" rx="8" fill="#fce4ec" stroke="#f72585" stroke-width="1.5"/>
+  <text x="156" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#d6006e">주요 약점 · 리스크</text>
+  <line x1="72" y1="243" x2="240" y2="243" stroke="#f72585" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="156" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">Validation 결과 요약</text>
+  <text x="156" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Weaknesses / Risks</text>
+
+  <!-- Cell 5: 주요 장점 -->
+  <rect x="272" y="214" width="200" height="70" rx="8" fill="#e3f2fd" stroke="#3a86ff" stroke-width="1.5"/>
+  <text x="372" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2a76ef">주요 장점</text>
+  <line x1="288" y1="243" x2="456" y2="243" stroke="#3a86ff" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="372" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">Divergent 결과 요약</text>
+  <text x="372" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Strengths</text>
+
+  <!-- Cell 6: 추가 발전 방향 -->
+  <rect x="488" y="214" width="236" height="70" rx="8" fill="#f3e5f5" stroke="#8338ec" stroke-width="1.5"/>
+  <text x="606" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7209b7">추가 발전 방향</text>
+  <line x1="504" y1="243" x2="708" y2="243" stroke="#8338ec" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="606" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">대안 · 확장 시나리오</text>
+  <text x="606" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Next possibilities</text>
+
+  <!-- ── Row 3: Next Steps (full width) ── -->
+  <rect x="56" y="300" width="668" height="64" rx="8" fill="#e8f5e9" stroke="#06d6a0" stroke-width="2"/>
+  <text x="390" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#069c75">선택 시 다음 단계 제안</text>
+  <line x1="72" y1="330" x2="708" y2="330" stroke="#06d6a0" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="390" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">이 아이디어를 채택할 경우 이어가야 할 구체적 실행 방향</text>
+
+  <!-- Footer note -->
+  <text x="390" y="406" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#aaa">※ 원시 로그 전체가 아닌, 핵심 판단과 발전 과정을 압축 정리한 비교 가능한 문서</text>
+</svg>
